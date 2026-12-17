@@ -1,6 +1,6 @@
-# 🌐 Bhumi Sharma — Personal Portfolio (2026)
+# 🌐 Bhumi Sharma — UI/UX Designer Portfolio 
 
-> A lightweight, responsive personal portfolio website showcasing my work across UI/UX design, front-end development, data analytics, and interactive web projects.
+> A lightweight, responsive personal portfolio website showcasing my work across UI/UX design, front-end development, and interactive web projects.
 
 ---
 
